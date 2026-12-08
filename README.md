@@ -68,11 +68,6 @@ The shader code itself is **not written by AI**. All code modifications and shad
 
 ---
 
-# Performance
-A comparison chart between the two shaders. Please note that these benchmarks were captured in a random location, so the FPS values serve as an example.
-
-![Frame Rendering Time Comparison](./frame-rendering-comparison.svg)
-
 # Features
 
 ### Improved screen space reflections
